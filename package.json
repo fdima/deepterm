@@ -1,0 +1,32 @@
+{
+  "name": "deepterm",
+  "version": "1.0.0",
+  "description": "Bring DeepSeek to your terminal.",
+  "main": "dist/deepterm-api.js",
+  "scripts": {
+    "start": "bun run src/deepterm-api.ts",
+    "cli": "bun run src/deepterm.ts",
+    "dev": "bun run --watch src/deepterm-api.ts",
+    "build": "bun build src/deepterm.ts --compile --outfile build/deepterm --minify --target node",
+    "build:api": "bun build src/deepterm-api.ts --compile --outfile build/deepterm-api --minify --target node",
+    "typecheck": "tsc --noEmit",
+    "test": "bun run test-log.mjs && bun run test-auth.mjs && bun run test-cli.mjs && bun run test-history.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "form-data": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.5.1",
+    "nodemon": "^3.1.10",
+    "typescript": "^7.0.2"
+  }
+}
